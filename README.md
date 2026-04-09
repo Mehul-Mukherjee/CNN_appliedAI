@@ -44,13 +44,29 @@ A deep learning model was built and trained on the MNIST dataset to recognize ha
 
 ### 🔢 Training Loss per Epoch
 
-* Epoch 1: 0.1712
-* Epoch 2: 0.0487
-* Epoch 3: 0.0332
-* Epoch 4: 0.0249
-* Epoch 5: 0.0200
+* Epoch 1: 0.1848
+* Epoch 2: 0.0505
+* Epoch 3: 0.0333
+* Epoch 4: 0.0258
+* Epoch 5: 0.0199
 
-👉 The model shows **consistent and stable convergence**, indicating effective learning.
+👉 The model shows **smooth and stable convergence**, indicating effective learning.
+
+---
+
+### 🎯 Test Accuracy
+
+* **99.05% accuracy on MNIST test dataset**
+
+👉 This demonstrates **high generalization performance** on unseen data.
+
+---
+
+### 📈 Loss Curve
+
+<p align="center">
+  <img src="results/loss.png" width="500"/>
+</p>
 
 ---
 
